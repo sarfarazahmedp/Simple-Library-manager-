@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library Manager</title>
+    <!-- Icons ke liye link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS File Link -->
+    <link rel="stylesheet" href="Library.css">
+</head>
+<body>
+
+    <!-- Main Container -->
+    <div class="glass-container">
+        
+        <!-- Form Side -->
+        <div class="form-section">
+            <h2><i class="fa-solid fa-plus-circle"></i> Add New Book</h2>
+            
+            <div class="input-box">
+                <i class="fa-solid fa-book"></i>
+                <input type="text" id="title" placeholder="Book Title">
+            </div>
+            
+            <div class="input-box">
+                <i class="fa-solid fa-user-pen"></i>
+                <input type="text" id="author" placeholder="Author Name">
+            </div>
+            
+            <div class="input-box">
+                <i class="fa-solid fa-barcode"></i>
+                <input type="text" id="isbn" placeholder="ISBN Number">
+            </div>
+            
+            <!-- File Upload -->
+            <div class="file-upload-box">
+                <label for="bookFile" class="file-label">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span id="fileName">Click to Upload Book (PDF/Doc)</span>
+                </label>
+                <input type="file" id="bookFile" accept=".pdf,.epub,.txt,.doc,.docx" style="display:none;">
+            </div>
+            
+            <button class="add-btn" onclick="addBook()">Add to Library</button>
+        </div>
+
+        <!-- List Side -->
+        <div class="list-section">
+            <h2><i class="fa-solid fa-list"></i> Your Collection</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>File</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="book-list">
+                    <!-- Books yahan aayengi -->
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <!-- JS File Link -->
+    <script src="Library.js"></script>
+</body>
+</html>
